@@ -1,0 +1,14 @@
+{
+  "name": "kartveda-marketplace",
+  "version": "1.0.0",
+  "private": true,
+  "description": "KartVeda - Full-stack multi-vendor e-commerce marketplace (COD only)",
+  "scripts": {
+    "server": "npm --prefix server run dev",
+    "client": "npm --prefix client run dev",
+    "build": "npm --prefix client run build",
+    "seed": "npm --prefix server run seed",
+    "db:init": "npm --prefix server run db:init",
+    "test:audit": "npm --prefix server run test:audit"
+  }
+}
